@@ -41,7 +41,7 @@ function App() {
             onKeyDown={handleKeyDown}
             placeholder="Add a new task"
           />
-          <button onClick={addTask}>Add</button>
+          <button onClick={addTask}>Add2</button>
         </div>
 
         {tasks.length === 0 ? (
